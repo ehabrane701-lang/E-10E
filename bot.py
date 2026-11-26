@@ -77,15 +77,15 @@ CHANNEL_EHAB_LINK = "https://t.me/ehabsms7"
 user_bot = "T90T0BOT"
 
 DEV_TELEGRAM = "https://t.me/Y_20_20"
-WEBAPP_URL = os.environ.get("WEBAPP_URL", "").rstrip("/")
-RENDER_EXTERNAL_URL = os.environ.get("RENDER_EXTERNAL_URL", "").rstrip("/")
+WEBAPP_URL = os.environ.get("WEBAPP_URL", "https://e-10e.onrender.com").rstrip("/")
+RENDER_EXTERNAL_URL = os.environ.get("RENDER_EXTERNAL_URL", "https://e-10e.onrender.com").rstrip("/")
 RENDER_PORT = int(os.environ.get("PORT", "10000"))
 
 FIRE_EFFECT_ID = "5104841245755180586"
 
 TOKEN = os.environ.get("BOT_TOKEN", "8921078183:AAENKizzc9GisNMDf6saTaxzXdF_-WCU3qY")
 BOT_TOKEN = TOKEN
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "5603553783"))
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "1002670694"))
 BANS = {}
 VIP = {}
 USERS = {}
@@ -494,7 +494,6 @@ def repair_source(source, instructions, file_name, model_id=None):
 
 
 
-
 def configure_bot_commands() -> None:
     try:
         bot.set_my_commands([
@@ -504,7 +503,7 @@ def configure_bot_commands() -> None:
         ])
     except Exception as e:
         logger.error("set_my_commands error: %s", e)
-        
+
         
 # ============ دوال تحليل النظام وحساب المساحات ============
 def _get_ipinfo():
@@ -4407,10 +4406,14 @@ print("=" * 60)
 print("𝗘𝗛𝗔𝗕 𝗔𝗟-𝗛𝗢𝗨𝗕𝗔𝗡𝗜 BOT — UNIFIED PAID HOST & SECURITY (24/7)")
 print("=" * 60)
 
+
+
 if __name__ == "__main__":
+    configure_bot_commands()
     while True:
         try:
             bot.infinity_polling(skip_pending=True, timeout=60, long_polling_timeout=60)
         except Exception as err:
             print(f"Polling Error: {err}")
             time.sleep(3)
+
